@@ -1,0 +1,28 @@
+/*
+ * PALETTE PROVENANCE: every literal below was sampled from pixels of the project's own art.
+ * [L] brand/LOGO SOLANADEVNETMINER PNG...png  RGBA, colour type 6, 2000x2000, 75.6% transparent pure black
+ * [O] brand/LOGO SOLANADEVNETMINER PNG.png    RGB,  colour type 2, 2000x2000, opaque (ground #dcd6ee, 75.7%)
+ * [C] reference/SOLANADEVNETMINER*.jpg.jpeg   cover art, 1600x900, opaque
+ * This is the only source file allowed to hold colour literals.
+ */
+:root {
+  color-scheme: light;
+  --color-paper: #dcd6ee;      /* [O] ground */
+  --color-mist: #f2e4fd;       /* [C] sky highlight */
+  --color-field: #fdfbfd;      /* [C] cloud white */
+  --color-glow: #d2c5fb;       /* [L] casing highlight */
+  --color-body: #b9aaec;       /* [L] casing, most frequent opaque pixel */
+  --color-shade: #beb6db;      /* [L] floor shadow */
+  --color-mid: #8d7ccc;        /* [L] casing bevel */
+  --color-accent: #4531b4;     /* [C] deep violet */
+  --color-accent-2: #6b54e3;   /* [C] bright violet */
+  --color-deep: #2e218d;       /* [C] ground violet */
+  --color-ink: #18172a;        /* [L] fan well */
+  --color-night: #0c0a3b;      /* [C] headline navy */
+  --color-soft: #44436c;       /* [L] hose slate */
+  --color-ok: #7bf8b0;         /* [L] green lamp */
+  --color-ok-deep: #2b746a;    /* [L] green lamp rim */
+  --color-bad: #fd615b;        /* [L] red lamp */
+  --color-bad-deep: #a91f26;   /* [L] red lamp rim */
+  --color-warm: #fd9560;       /* [L] amber lamp */
+}
